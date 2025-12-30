@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ar" dir="ltr">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> MELISSA RESTURANT 👨‍🍳</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+	<div class="container1">
+		<h1>MELISSA'S RESTURANT</h1>
+	</div>
+	<div class="container2">
+	<h2>مرحبا بك في مطعم ميليسا</h2>
+	</div>
+	<h3> 🍽️ Food Menu📜</h3>
+	<div class="flex-wraped">
+	<table>
+		<thead>
+		<tr>
+			<th>Food Type</th>
+			<th>Price</th>
+			<th>Time For Waiting</th>
+			<th>Dish photo's</th>
+			<th>Order Here</th>
+		</tr>	
+	</thead>
+	<tbody>
+        <tr class="hover-effect">
+			<td><ul><li>سمك مشوي مع الليمون 🐟 (Fish)</li></ul>
+			</td><td>JD 5.0</td><td>15 min</td><td><a href="orderpage1.html" class="button1" id="button1">عرض الطبق</a></td>
+			<td><button type="button" class="button1" one-click="addToOrder('سمك مشوي 🐟', 'JD 5.0')">اطلب الآن 🛒</button></td>
+        </tr>
+		
+        <tr class="hover-effect">
+			<td><ul><li>دجاج مشوي على الفحم 🍗(chicken)</li></ul>
+            </td><td>JD 7.5 </td><td>25 min</td><td><a href="orderpage1.html" class="button2" id="button2">عرض الطبق</a></td>
+			<td><button type="button" class="button1" one-click="addToOrder('دجاج مشوي على الفحم 🍗', 'JD 7.5')">اطلب الآن 🛒</button></td>
+        
+		<tr class="hover-effect">
+			<td> <ul>   <li>الأرز البسمتي🍚 (Rice)</li></ul>
+            </td><td>JD 2.5</td><td>5 min</td><td><a href="orderpage1.html" class="button3" id="button3">عرض الطبق</a></td>
+            <td><button type="button" class="button1" one-click="addToOrder('الأرز البسمتي🍚 ', 'JD 2.5')">اطلب الآن 🛒</button></td>
+		</tr>
+		
+    </table>
+		<div class="food-showcase">
+			<img src="g6.jpg" alt="Signature Dish" class="hover-effect">
+		</div>
+    </div>
+    <div id="sideDrawer" class="sidebar">
+    <h2>طلبك (Your Order)</h2>
+    <p>Details about the food item will appear here...</p>
+    </div>
+    <div id="mainContent">
+    </div>
+
+    <form>
+		<input type="submit" value="submit">
+		<input type="text" id="online-resturant" name="online resturant">
+		<label for="online-resturant">اذا عندك اقتراح ممكن تشاركه هنا</label>
+    	
+    </form>
+    <h3> For more information contact us on 079xxxxxxx</h3>
+</body>	
+</html>

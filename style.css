@@ -1,0 +1,128 @@
+
+
+        body {
+            background-image: url(Background.jpg);
+	        background-size: cover;
+	        background-position:fit;
+	        background-repeat: no-repeat;
+	        background-attachment: fixed;
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            padding: 10px;
+            margin: 0;
+            font-size: 15px;
+            } 
+            
+        p{
+	           color: #333;
+	           font-size:15px;  
+               text-align: center;
+             }
+
+        
+        .container1 {
+            width: 80%;
+            margin: auto;
+            background:rgba(255, 255, 255, 0.52);
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);     
+            }
+        .container2 { 
+            width: 40%;
+            margin: auto;
+            background:rgba(255, 255, 255, 0.52);
+            padding: 10px;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);   
+            }
+        h1 {
+            color: #333;
+            text-align: center;
+            font-style:italic ;
+            }
+        h2 {
+            color: #333;
+            text-align: center;
+            font-style:italic ;
+        }
+        h3 {
+            color: #333;
+            text-align: left;
+            font-style:italic ;
+            font-size: medium;
+        }
+        
+        table {
+            width: 70%;
+            border-collapse: collapse;
+            margin: 20px 11px;
+            color: #333;
+            background-color: rgba(255, 255, 255, 0.52);
+            margin-left: auto;
+            margin-right: 0;
+        }
+        
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: center;
+        }
+        
+        th {
+            background-color: rgba(76, 175, 80, 0.73);
+            color: white;
+        }
+       
+        .flex-wraped {
+            display: flex;
+            justify-content: left;
+            align-items: center;     
+            gap: 20px;               
+            width: 90%;
+            margin: auto;
+            opacity: 0.9;
+        }
+        .button1,.button2,.button3{
+            display:inline-block;
+            padding: 10px 20px;
+            background-color: rgba(240, 248, 255, 0.65);
+            text-decoration: none;
+            border-radius: 10px;
+            }
+        
+        form {
+            margin-top: 30px;
+            padding: 20px;
+            background: rgba(249, 249, 249, 0.52);
+            border-radius: 8px;
+            position: center;
+            text-align: center;
+        }
+        
+        input, button {
+            padding: 10px;
+            margin: 5px;
+            text-align: center;
+        }
+        
+        .special-text {
+            font-size: 20px;
+            color: blue;
+            font-weight: bold;
+        }
+        
+        .hover-effect:hover {
+            transform: scale(1.05);
+            transition: 0.3s;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            color: #666;
+        }
+            
+container{
+	background-color:#f0f0f1;
+	padding:14px;
+}
